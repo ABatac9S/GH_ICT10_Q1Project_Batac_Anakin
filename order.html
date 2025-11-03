@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>SCL | Order</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+    <div class="navbar">
+        <h2>The SCL</h2>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="order.html" class="active">Order</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>Food Ordering System</h2>
+        <form>
+            <p><strong>Menu:</strong></p>
+            <label><input type="checkbox" id="stroganoff" value="85"> Beef Stroganoff (₱85.00)</label><br>
+            <label><input type="checkbox" id="cheeseroll" value="45"> Cheese Rolls (₱45.00)</label><br>
+            <label><input type="checkbox" id="gardensalad" value="120"> Garden Salad (₱120.00)</label><br>
+            <label><input type="checkbox" id="lemonade" value="35"> Lemonade (₱35.00)</label><br>
+            <label><input type="checkbox" id="mineral" value="25"> Mineral Water (₱25.00)</label><br><br>
+
+            <p><strong>Customer Details:</strong></p>
+            <input type="text" id="cust_name" placeholder="Enter Name"><br>
+            <input type="text" id="cust_address" placeholder="Enter Address"><br>
+            <input type="text" id="cust_contact" placeholder="Enter Contact Number"><br>
+
+            <input type="button" py-click="create_order" value="Create Order" class="btn">
+        </form>
+
+        <div id="output" class="output-box"></div>
+        <a href="index.html"><button class="back-btn">Back to Home</button></a>
+    </div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>

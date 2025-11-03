@@ -1,0 +1,154 @@
+body {
+    font-family: 'Cinzel', serif;
+    background-color: #181818;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #7a0000;
+    color: #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.navbar h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #ff2222;
+}
+
+.nav-links a {
+    color: #f0f0f0;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.nav-links a:hover, .active {
+    color: #ff6666;
+    text-shadow: 0 0 6px #ff0000;
+}
+
+.container {
+    background: #262626;
+    margin: 40px auto;
+    padding: 40px;
+    width: 85%;
+    max-width: 750px;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(122, 0, 0, 0.6);
+    text-align: center;
+}
+
+h2, h3 {
+    color: #ffbbbb;
+    text-shadow: 0 0 6px #ff3333;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.menu-table th, .menu-table td {
+    border-bottom: 1px solid #555;
+    padding: 10px;
+}
+
+.menu-table th {
+    background-color: #7a0000;
+    color: #f0f0f0;
+}
+
+button, .btn {
+    background: #7a0000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s, box-shadow 0.3s;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+button:hover, .btn:hover {
+    background: #a82222;
+    box-shadow: 0 0 10px #ff5555;
+}
+
+input[type="text"] {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background-color: #181818;
+    color: #f0f0f0;
+}
+
+.output-box {
+    background-color: #181818;
+    border: 1px solid #7a0000;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: inset 0 0 10px #ff000040;
+}
+
+.receipt {
+    background-color: #2b2b2b;
+    border: 1px solid #7a0000;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+}
+
+.receipt h3 {
+    color: #ff9999;
+    text-shadow: 0 0 6px #ff3333;
+}
+
+.contact-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: #262626;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    border: 1px solid #7a0000;
+    box-shadow: 0 0 15px rgba(122, 0, 0, 0.4);
+}
+
+.card h3 {
+    color: #ffaaaa;
+    text-shadow: 0 0 5px #ff3333;
+}
+
+.footer {
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.back-btn {
+    background: #a82222;
+}
+
+.back-btn:hover {
+    background: #ff4444;
+    box-shadow: 0 0 10px #ff0000;
+}
